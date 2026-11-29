@@ -1,0 +1,6 @@
+{
+  "name": "Penang Hokkien",
+  "description": "Interactive Penang Hokkien learning guide and live AI translator for Penang visitors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
